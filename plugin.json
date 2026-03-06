@@ -1,0 +1,25 @@
+{
+    "$schema": "https://go.kicad.org/api/schemas/v1",
+    "identifier": "vn.thanhduongvs.round-tracks",
+    "name": "Round Tracks",
+    "description": "Automatically rounds PCB track corners with native arc support.",
+    "runtime": {
+        "type": "python",
+        "min_version": "3.10"
+    },
+    "actions": [
+        {
+            "identifier": "round-tracks",
+            "name": "Round Tracks",
+            "description": "Automatically rounds PCB track corners with native arc support.",
+            "show-button": true,
+            "scopes": [
+                "pcb"
+            ],
+            "entrypoint": "main.py",
+            "icons-light": [
+                "icon.png"
+            ]
+        }
+    ]
+}
